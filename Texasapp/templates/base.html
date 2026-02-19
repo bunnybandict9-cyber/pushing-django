@@ -1,0 +1,86 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{%block title%}Wolftech {%endblock%}</title>
+    <link rel="stylesheet" href="{%static 'bootstrap/css/bootstrap.min.css'%}">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg bg-danger">
+  <div class="container-fluid">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo01">
+      <a class="navbar-brand" href="#">WolfTech Enterprices</a>
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="{%url 'index'%}">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{%url 'about'%}">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link enabled" aria-disabled="true" href="{%url 'services'%}">Services</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link enabled" aria-disabled="true" href="{%url 'contact'%}">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+<!--unique content-->
+{%block content%}
+
+{%endblock%}
+
+
+<footer class="bg-dark text-white m-4">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-4">
+        <h3 class="fw-bolder">Wolf-Tech Institution</h3>
+        <p>We are a software training institution where we train young Kenyans on MIT</p>
+      </div>
+      <div class="col-md-4">
+        <h4 class="text-success text-decoration-underline">Quick Links</h4>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-info text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-info text-decoration-none">About Us</a></li>
+          <li><a href="#" class="text-info text-decoration-none">Our Programmes</a></li>
+          <li><a href="contact.html" class="text-info text-decoration-none">Contact Us</a></li>
+        </ul>
+
+      </div>
+      <div class="col-md-4">
+        <h4 class="text-success text-decoration-underline">Contact Us</h4>
+            <p><i class="bi bi-geo-alt-fill"></i>  Nairobi, Kenya</p>
+            <p><i class="bi bi-envelope-plus"></i>  darkwolf100@gmail.com</p>
+            <p><i class="bi bi-telephone-fill"></i>  0796415305/0754856985</p>
+            <p><i class="bi bi-whatsapp"></i>  0796415305/0754856985</p>
+
+      </div>
+       <div class="col-md-4">
+      <h4 class="text-success text-decoration-underline">Follow Us:</h4>
+         <a href="https://www.youtube.com/results?search_query=emobilis" class="text-info me-3"><i class="bi bi-youtube fs-2"></i></a>
+         <a href="https://www.instagram.com/" class="text-info me-3"><i class="bi bi-instagram fs-2"></i></a>
+         <a href="http://www.x.com/" class="text-info me-3"><i class="bi bi-twitter-x fs-2"></i></a>
+    </div>
+
+    </div>
+
+
+  </div>
+
+
+</footer>
+
+<script src="{%static 'bootstrap/js/bootstrap.min.js'%}"></script>
+</body>
+</html>

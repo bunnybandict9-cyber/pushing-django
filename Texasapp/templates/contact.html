@@ -1,0 +1,36 @@
+{% extends 'base.html'%}
+{%block title %}Contact Us {%endblock%}
+{%block content%}
+
+<h2 class="text-center text-info fw-bolder">Our Contacts</h2>
+<p class="text-center">You can reach us at our main office located at Kipro Center, 5th floor</p>
+<div class="container">
+        <div class="row">
+            <div class="col-md-6 my-4 shadow-lg rounded p-4 bg-warning-subtle">
+                <h2 class="text-secondary text-center">Send us a message</h2>
+
+                <form method="POST">
+                    {% csrf_token%}
+                    <div mb-3>
+                        <label for="Full_Name" class="form-label">Full Name</label>
+                        <input type="text" name="Full_Name" id="Full_Name" class="form-control" placeholder="John Doe">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email">Email Address</label>
+                        <input type="email" name="email" id="email" class="form-control" placeholder="JohnDoe100@gmail.com">
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="message" class=form-label>Message</label>
+                        <textarea id="message" class="form-control" name="message" rows="4" placeholder="Text your message or concern here"></textarea>
+                    </div>
+
+                    <button class="btn btn-success w-100">SEND MESSAGE</button>
+                </form>
+
+            </div>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127636.77750061135!2d36.905781419374556!3d-1.3870217971986818!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1385fa0e9aa3%3A0x26fb85fc33fefc70!2sFadhili%20Junior%20School!5e0!3m2!1sen!2ske!4v1769415184668!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+
+{%endblock%}
